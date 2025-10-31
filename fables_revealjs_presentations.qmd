@@ -771,7 +771,7 @@ For ten years, Hold apprenticed—learning to read water, to choose wood by its 
 
 ::: {.column width="40%"}
 
-![](beaver_collapse.png){width="100%"}
+![](beaver_collapse.png){width="100%" height="300px" style="object-fit: fill;"}
 :::
 
 ::::
@@ -786,8 +786,17 @@ IMAGE PROMPT FOR beaver_collapse.png:
 
 ---
 
-## The Demonstration {background-image="images/beaver_test.png" background-size="cover"}
+## The Demonstration 
 
+:::: {.columns style="align-items: center; column-gap: 30px;"}
+
+::: {.column width="40%"}
+![](beaver_test.png){width="100%" height="300px" style="object-fit: fill;"}
+:::
+
+
+
+::: {.column width="60%"}
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
 When Hold returned to Dam, he challenged the engineering school:
@@ -801,16 +810,23 @@ They loaded both with stone. The school's bridge groaned and swayed. Hold's brid
 The demonstration convinced the council.
 
 :::
+:::
+
+::::
 
 <!-- 
 IMAGE PROMPT FOR beaver_test.png:
-"Two bridges side by side being tested with heavy stones, crowd of beavers watching, one bridge swaying dangerously while Hold's bridge stands firm and steady, moment of undeniable truth, dramatic demonstration scene, painted background, tension and resolution, classic Disney justice-served moment"
+"Two bridges side by side being tested with heavy stones, crowd of beavers watching, one bridge swaying dangerously while Hold's bridge stands firm and steady, moment of undeniable truth, dramatic demonstration scene, painted background, tension and resolution, classic Disney justice-served moment.  Keep it light enough to easily see all the action"
 -->
+
 
 ---
 
 ## Knowledge Restored {background-image="images/beaver_success.png" background-size="cover"}
 
+:::: {.columns style="align-items: center; column-gap: 30px;"}
+
+::: {.column width="60%"}
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
 Hold reformed the school—marrying theory with apprenticeship. Theory and practice together.
@@ -820,17 +836,29 @@ Within a generation, Dam's bridges were trusted once more.
 **The Moral:** Some knowledge lives in the hands and cannot be transferred to books alone. Heroes don't just speak truth—they prove it through works that cannot be denied.
 
 :::
+:::
+
+::: {.column width="40%"}
+![](beaver_success.png){width="100%" height="300px" style="object-fit: fill;"}
+
+:::
+
+::::
 
 <!-- 
 IMAGE PROMPT FOR beaver_success.png:
-"Hold teaching new students both in classroom and on actual bridge construction, balance of book learning and hands-on practice, students engaged and learning properly, respected master with successful students, classic Disney happy ending with wisdom passed on, painted background, warm golden light"
+"Hold teaching new students both in classroom and on actual bridge construction, balance of book learning and hands-on practice, students engaged and learning properly, respected master with successful students, painted in a warm, luminous storybook style with bright, natural daylight so all details are clearly visible — balanced lighting with gentle golden tones, like a classic Disney scene at sunrise or late afternoon, height = 300px.”
 -->
 
 ---
 
-# The Eagle Cartographers {background-color="#1a2a3a"}
+# The Eagle Cartographers 
 
-![](images/eagle_mountains.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.5"}
+
+
+![](eagle_mountains.png){width="100%" height="300px" style="object-fit: fill;"}
+
+
 
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
@@ -844,12 +872,15 @@ As the world expanded, young Silas proposed: "Let's compile reports from other b
 
 <!-- 
 IMAGE PROMPT FOR eagle_mountains.png:
-"Majestic eagle cartographers in a high mountain aerie, detailed maps spread across large tables, eagles examining coastlines through windows, professional and dedicated atmosphere, Disney's more majestic adventure scenes like Rescuers Down Under, painted background, mountain peaks and sky, cool colors with warm interior light"
+"Majestic eagle cartographers in a high mountain aerie, detailed maps spread across large tables, eagles examining coastlines through windows, professional and dedicated atmosphere, painted in a warm, luminous storybook style with bright, natural daylight so all details are clearly visible — balanced lighting with gentle golden tones, like a classic Disney scene at sunrise or late afternoon, height = 300px."
 -->
 
 ---
 
-## Maps Verify Themselves {background-image="images/eagle_false_maps.png" background-size="cover"}
+## Maps Verify Themselves 
+
+![](eagle_false_maps.png){width="100%" height="300px" style="object-fit: fill;"}
+
 
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
@@ -865,12 +896,14 @@ The maps began verifying themselves.
 
 <!-- 
 IMAGE PROMPT FOR eagle_false_maps.png:
-"A chaotic guild office with eagles frantically compiling reports, maps covering walls with contradictory information, some eagles looking uncertain, papers flying everywhere, contrast with earlier careful work, Disney's scenes of bureaucratic chaos, painted style, cluttered and confusing atmosphere"
+"A chaotic guild office with eagles frantically compiling reports, maps covering walls with contradictory information, some eagles looking uncertain, papers flying everywhere, contrast with earlier careful work, painted in a warm, luminous storybook style with bright, natural daylight so all details are clearly visible — balanced lighting with gentle golden tones, like a classic Disney scene at sunrise or late afternoon, height = 300px."
 -->
 
 ---
 
-## Clear Insists on Truth {background-image="images/eagle_clear.png" background-size="cover"}
+## Clear Insists on Truth 
+
+![](eagle_clear.png){width="100%" height="300px" style="object-fit: fill;"}
 
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
@@ -888,12 +921,15 @@ She demonstrated. The King sent birds to verify. Clear was right.
 
 <!-- 
 IMAGE PROMPT FOR eagle_clear.png:
-"A determined young eagle flying along dangerous coastlines in harsh weather, carefully mapping with tools, dedication to getting it right despite difficulty, solo journey of verification, classic Disney hero's journey aesthetic, painted background, dramatic skies and seas, perseverance shown through weather and determination"
+"A determined young eagle flying along dangerous coastlines in harsh weather, carefully mapping with tools, dedication to getting it right despite difficulty, solo journey of verification, painted in a warm, luminous storybook style with bright, natural daylight so all details are clearly visible — balanced lighting with gentle golden tones, like a classic Disney scene at sunrise or late afternoon, height = 300px."
 -->
 
 ---
 
 ## Honest Cartography {background-image="images/eagle_restored.png" background-size="cover"}
+
+![](eagle_restored.png){width="100%" height="300px" style="object-fit: fill;"}
+
 
 ::: {style="padding: 0px 20px; background: rgba(255,255,255,0.9); border-radius: 20px;"}
 
@@ -907,7 +943,7 @@ The guild rebuilt its reputation on honest uncertainty.
 
 <!-- 
 IMAGE PROMPT FOR eagle_restored.png:
-"A reformed cartographer's guild, Clear showing the king and council a map with clear markings of verified vs unverified areas, transparency and honesty restored, maps being used successfully by ship captains, classic Disney wisdom-and-justice-prevail ending, painted background, clear bright light suggesting clarity and truth"
+"A reformed cartographer's guild, Clear showing the king and council a map with clear markings of verified vs unverified areas, transparency and honesty restored, maps being used successfully by ship captains, painted in a warm, luminous storybook style with bright, natural daylight so all details are clearly visible — balanced lighting with gentle golden tones, like a classic Disney scene at sunrise or late afternoon, height = 300px."
 -->
 
 ---
@@ -939,7 +975,7 @@ IMAGE PROMPT FOR pattern_background:
 
 # The Lesson {background-color="#2c1810"}
 
-![](images/closing_wisdom.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.6"}
+![](closing_wisdom.png){width="100%"}
 
 ::: {style="padding: 80px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px; color: black;"}
 
