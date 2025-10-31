@@ -1,0 +1,348 @@
+# Image Generation Prompts for Fables Presentation
+
+## Instructions
+Copy each prompt below and paste into your preferred AI image generator:
+- DALL-E (via ChatGPT Plus or OpenAI API)
+- Midjourney (via Discord)
+- Leonardo.ai
+- Ideogram
+- Adobe Firefly
+
+**Style note**: Each prompt includes "classic Disney 1950s-1960s painted background style" to maintain consistency.
+
+---
+
+## 1. TITLE BACKGROUND (title_background.png)
+**Priority: CRITICAL - Sets tone for entire presentation**
+
+```
+An enchanting storybook opening page with a large ornate book lying open, magical sparkles and light emanating from the pages, warm candlelight glow, medieval fantasy style, rich browns and golds, classic Disney animation aesthetic from 1950s-1960s Sleeping Beauty era, painted background art style, no text, fairy tale atmosphere, masterful composition
+```
+
+**Alternative if too complex:**
+```
+Open storybook with magical light glowing from pages, warm candlelight, ornate borders, classic Disney Sleeping Beauty painted style, rich warm colors, no text
+```
+
+---
+
+## 2. SPIDER GUILD HALL (spider_guild.png)
+**Priority: HIGH - First story opener**
+
+```
+A majestic spider guild hall interior in a mystical forest setting, elegant anthropomorphic spiders working at ornate wooden weaving looms, shimmering magical silk threads catching moonlight through Gothic stained glass windows, warm lantern lighting, rich tapestries hanging on stone walls, classic Disney Sleeping Beauty castle interior aesthetic, 1960s painted background style, no modern elements, medieval craftsmanship
+```
+
+---
+
+## 3. SPIDER REFORM (spider_reform.png)
+
+```
+A young royal spider prince in elegant Renaissance-style robes gesturing dramatically at a university podium, educational diagrams and modern charts on walls behind him, other anthropomorphic spiders in academic dress taking notes, bright administrative office setting, classic storybook illustration style, 1960s Disney animation aesthetic similar to Robin Hood or Sword in the Stone, warm colors, scholarly atmosphere
+```
+
+---
+
+## 4. SPIDER HERO TRAINING (spider_hero.png)
+**Priority: HIGH - Shows the hero's journey**
+
+```
+A determined young spider with a silk blindfold being trained by a wise elderly master spider in a cozy tree hollow workshop, dim lantern light creating warm shadows, silk threads and weaving tools visible on workbenches, emotional teaching moment between generations showing patience and dedication, classic Disney mentor-student dynamic like Merlin and Arthur from Sword in the Stone, hand-painted background style, warm earth tones, heartfelt atmosphere
+```
+
+---
+
+## 5. SPIDER VICTORY (spider_victory.png)
+
+```
+A spider guild celebration scene with beautiful shimmering tapestries displayed on walls, young spider Silk being honored by the prince, guild members applauding respectfully, golden sunset light streaming through tall Gothic windows, triumphant but humble atmosphere, classic Disney happy ending scene aesthetic like Cinderella or Sleeping Beauty finale, rich jewel tones, painted background style, warm and inspiring
+```
+
+---
+
+## 6. RABBIT ISLAND (rabbit_island.png)
+**Priority: HIGH - Second story opener**
+
+```
+A peaceful rabbit island community with cozy burrows built into rolling green hills, sparkling ocean in background, cherry blossom trees in bloom, quaint village with cobblestone paths, anthropomorphic rabbits in old-fashioned clothing going about daily life, pastoral and serene atmosphere, classic storybook illustration combining Beatrix Potter charm with Disney's Robin Hood style, soft watercolor aesthetic, golden hour lighting, idyllic and peaceful
+```
+
+---
+
+## 7. RABBIT FLEET (rabbit_fleet.png)
+
+```
+A weathered, scarred refugee rabbit in tattered clothes standing before a pristine bureaucratic office desk, well-dressed clerk rabbit in neat vest examining papers with bureaucratic indifference, stark contrast between the worn refugee and the comfortable official, emotional scene showing disconnect, Disney Robin Hood character design style, muted colors for somber mood, painted background, poignant composition
+```
+
+---
+
+## 8. RABBIT HOPE (rabbit_hope.png)
+**Priority: HIGH - Hero moment**
+
+```
+A brave young rabbit woman writing by candlelight at a wooden desk in cozy room, determined and thoughtful expression, papers and quill pen, other young rabbits reading her written work in background showing support, inspiring moment of truth-telling and courage, classic Disney heroine aesthetic like Belle from Beauty and the Beast in library, warm interior lighting, painted style, inspirational mood
+```
+
+---
+
+## 9. RABBIT COMMUNITY (rabbit_community.png)
+
+```
+Diverse rabbits of different ages and backgrounds working together in a welcoming community center, helping actual refugees with genuine care, warm and caring atmosphere, sunset light through windows creating golden glow, everyone working together with authentic compassion, classic Disney community celebration scene like end of Robin Hood, painted background, rich warm colors, hopeful and united feeling
+```
+
+---
+
+## 10. BADGER MARKET (badger_market.png)
+**Priority: HIGH - Third story opener**
+
+```
+A bustling medieval marketplace with anthropomorphic badger merchants at wooden market stalls, prominent brass scales on every counter, colorful canvas awnings, goods piled high including grain sacks and produce, happy customers shopping, three rivers meeting in scenic background, prosperous and honest atmosphere, classic Disney market scene like Beauty and the Beast village opening, painted background style, warm daylight, vibrant and busy
+```
+
+---
+
+## 11. BADGER FLINT (badger_flint.png)
+
+```
+A scholarly badger in academic robes and spectacles gesturing at a chalkboard filled with philosophical diagrams and mathematical equations, other badgers looking confused or thoughtful, grand university lecture hall setting with books and scrolls, slightly pretentious academic atmosphere, Disney's Sword in the Stone aesthetic with Archimedes and Merlin's study feel, painted style, muted academic colors, intellectual but misguided mood
+```
+
+---
+
+## 12. BADGER TRUE (badger_true.png)
+**Priority: CRITICAL - Powerful hero image**
+
+```
+A determined young female badger merchant at her market stall, confidently weighing goods on perfectly balanced brass scales with professional care, honest and straightforward expression showing integrity, line of customers waiting trustingly, her sign reading 'Honest Weight Old Way' visible on wooden post, classic Disney heroine determination like Belle or Jasmine, painted background, golden afternoon light, strong and principled character
+```
+
+---
+
+## 13. BADGER RESTORED (badger_restored.png)
+
+```
+A thriving marketplace scene restored to full prosperity, young True being honored by the badger king in ceremonial moment, merchants with honest scales conducting fair trade, goods flowing freely, celebration atmosphere with bunting and flags, classic Disney triumphant ending like Sleeping Beauty celebration scene, painted background, rich jewel tones, golden hour lighting, justice and prosperity restored
+```
+
+---
+
+## 14. OWL HOSPITAL (owl_hospital.png)
+**Priority: HIGH - Fourth story opener**
+
+```
+A grand owl hospital and medical academy built into ancient oak tree trunks, Gothic arched windows glowing with warm interior light, wise anthropomorphic owl physicians in medical robes treating patients with care, medieval medical aesthetic meets forest magic, classical Disney Sleeping Beauty castle interior feel, painted background style, moonlight and lantern light combination, rich deep colors, atmosphere of learning and healing
+```
+
+---
+
+## 15. OWL PLAGUE (owl_plague.png)
+
+```
+A chaotic hospital ward scene, young owl physicians looking confused and overwhelmed while consulting medical textbooks desperately, elderly master owl physicians exhausting themselves treating critically ill patients in background, crisis atmosphere showing consequences of inadequate training, emotional scene, Disney's more serious dramatic moments like Sleeping Beauty's darker scenes, dramatic lighting contrasts, painted style, urgent mood
+```
+
+---
+
+## 16. OWL KEEN (owl_keen.png)
+**Priority: CRITICAL - Key hero training moment**
+
+```
+A young determined owl physician being trained by an ancient wise master owl in a remote mountain monastery, studying anatomical specimens and medical texts by candlelight, serious dedicated learning atmosphere, strong mentor-student bond showing respect and humility, classic Disney teacher-student dynamic like Sword in the Stone's Merlin and Arthur, painted background, warm earth tones and candlelight, focused and reverent mood
+```
+
+---
+
+## 17. OWL RESTORED (owl_restored.png)
+
+```
+A reformed owl medical guild with young Keen teaching the next generation properly, students learning both from books and hands-on practice with real patients, balance of compassion and competence, respected teaching hospital atmosphere with both modern and traditional elements harmonized, classic Disney wisdom-passing scene, painted background, warm balanced light, hopeful and competent atmosphere
+```
+
+---
+
+## 18. SONGBIRD MONASTERY (songbird_monastery.png)
+**Priority: HIGH - Fifth story opener, most mystical**
+
+```
+A mystical Buddhist-inspired monastery perched dramatically on snowy mountain peaks above the clouds, anthropomorphic songbirds in simple monks' robes, entrance to crystal caves glowing with ethereal purple and blue light, magical and spiritual atmosphere, majestic and remote setting, classic Disney fantasy aesthetic like Fantasia's more spiritual sequences, painted background, purple and blue color palette with magical lighting, transcendent mood
+```
+
+---
+
+## 19. SONGBIRD JAY SCHOOL (songbird_jay.png)
+
+```
+A flashy commercial school in a lowland city, songbirds striking tuning forks against glass cups in brightly lit modern classrooms, certificates and diplomas covering walls, superficial and commercial atmosphere contrasting sharply with true monastery, Disney's portrayal of charlatans and con artists like Honest John from Pinocchio, painted style, garish bright colors and harsh lighting, shallow and mercenary feeling
+```
+
+---
+
+## 20. SONGBIRD LISTEN (songbird_listen.png)
+**Priority: CRITICAL - Most spiritual/magical image**
+
+```
+A beautiful moment of spiritual breakthrough, a young songbird monk alone in a crystal cave, massive magical crystals glowing and resonating with ethereal rainbow light emanating from within, profound moment of enlightenment and transcendence, mystical and transcendent atmosphere, classic Disney magical moments like Fantasia or Sleeping Beauty's blessing scene, painted background, luminous iridescent colors, sense of truth revealing itself
+```
+
+---
+
+## 21. SONGBIRD TRUTH (songbird_truth.png)
+
+```
+Split composition scene: left side showing Jay's crowded commercial school with many students and certificates on walls, right side showing Listen's small humble teaching room with only a few dedicated students and actual glowing crystals present, visual contrast between quantity and quality, truth versus appearance symbolism, painted background, symbolic composition showing two paths, thoughtful color contrast
+```
+
+---
+
+## 22. BEAVER DAM CITY (beaver_dam.png)
+**Priority: HIGH - Sixth story opener**
+
+```
+A magnificent beaver city built along a great rushing river, impressive stone and timber bridges spanning the water in multiple places, anthropomorphic beaver engineers in work vests and tool belts examining blueprints, industrious and prosperous atmosphere, classic Disney busy village scene like Beauty and Beast village or Robin Hood's Nottingham, painted background, warm daylight, rich earth tones, productive and skilled craftsmanship
+```
+
+---
+
+## 23. BEAVER COLLAPSE (beaver_collapse.png)
+
+```
+A dramatic scene of a bridge collapse with debris falling into rushing water, beavers on shore looking shocked and horrified, young Hold beaver looking devastated realizing his inadequate training caused deaths, serious consequences shown respectfully, Disney's more dramatic serious moments like Bambi's fire scene or Sleeping Beauty's darker scenes, painted style, dramatic lighting and somber mood, weight of tragedy felt
+```
+
+---
+
+## 24. BEAVER TEST (beaver_test.png)
+**Priority: HIGH - Dramatic demonstration**
+
+```
+Two bridges side by side being tested with heavy stone weights, large crowd of beavers watching intently from safe distance, one bridge swaying and cracking dangerously while Hold's traditionally-built bridge stands perfectly firm and steady, moment of undeniable truth being revealed, dramatic demonstration scene, painted background, tension and resolution in composition, classic Disney justice-served moment, clear visual contrast
+```
+
+---
+
+## 25. BEAVER SUCCESS (beaver_success.png)
+
+```
+Master Hold teaching new generation of students both in classroom with blueprints and on actual bridge construction site, balance of book learning and hands-on practice, students engaged and learning properly from experienced master, atmosphere of respect and proper training, classic Disney happy ending with wisdom passed on correctly, painted background, warm golden light suggesting proper balance, competence and care combined
+```
+
+---
+
+## 26. EAGLE MOUNTAINS (eagle_mountains.png)
+**Priority: HIGH - Seventh story opener**
+
+```
+Majestic eagle cartographers in a high mountain aerie tower, detailed nautical maps and charts spread across large wooden tables, eagles examining distant coastlines through tall arched windows, professional and dedicated atmosphere with globes and instruments, Disney's more majestic adventure scenes like Rescuers Down Under, painted background, snow-capped mountain peaks and expansive sky visible, cool colors with warm interior light, scholarly precision
+```
+
+---
+
+## 27. EAGLE FALSE MAPS (eagle_false_maps.png)
+
+```
+A chaotic cartographer's guild office with eagles frantically compiling reports from various sources, contradictory maps covering every wall, some eagles looking uncertain and confused, papers flying everywhere in disarray, contrast with earlier careful methodical work, Disney's scenes of bureaucratic chaos and confusion, painted style, cluttered and confusing visual composition, disorder and uncertainty atmosphere
+```
+
+---
+
+## 28. EAGLE CLEAR (eagle_clear.png)
+**Priority: CRITICAL - Adventure and determination**
+
+```
+A determined young eagle flying along dangerous rocky coastlines in harsh stormy weather, carefully mapping with navigation tools and compass, dedication to accuracy despite difficulty, solo journey of verification and truth-seeking, classic Disney hero's journey aesthetic and adventure spirit, painted background, dramatic storm clouds and turbulent seas, perseverance and courage shown through weather conditions and determined expression
+```
+
+---
+
+## 29. EAGLE RESTORED (eagle_restored.png)
+
+```
+A reformed cartographer's guild hall, Clear presenting to the king and council a new map with clear honest markings distinguishing verified areas from unverified areas, transparency and integrity restored to the craft, maps being used successfully by ship captains with confidence, classic Disney wisdom-and-justice-prevail ending, painted background, clear bright light suggesting clarity and truth returned, honest and trustworthy atmosphere
+```
+
+---
+
+## 30. CLOSING WISDOM (closing_wisdom.png)
+**Priority: CRITICAL - Finale image**
+
+```
+A grand storybook closing illustration with all seven animal heroes gathered together in a circle of warm light: the spider with silk, the rabbit with a scroll, the badger with scales, the owl with medical symbol, the songbird with glowing crystal, the beaver with bridge tools, and the eagle with a map. Unity in pursuing truth, each holding symbol of their craft, classic Disney all-heroes-united finale like end of Sleeping Beauty, painted background, warm glowing golden light radiating from center, inspirational and hopeful composition, sense of completion
+```
+
+---
+
+## PRIORITY RANKING
+
+Generate in this order for maximum impact:
+
+### MUST HAVE (Generate First):
+1. **title_background.png** - Sets entire tone
+2. **badger_true.png** - Most powerful hero image
+3. **owl_keen.png** - Key training moment
+4. **songbird_listen.png** - Most magical moment
+5. **closing_wisdom.png** - Powerful finale
+
+### SHOULD HAVE (Generate Second):
+6. **spider_guild.png** - First story needs strong opener
+7. **rabbit_island.png** - Beautiful setting
+8. **beaver_test.png** - Dramatic proof moment
+9. **eagle_clear.png** - Adventure and determination
+
+### NICE TO HAVE (Generate Third):
+10-29. All remaining images enhance but aren't critical
+
+---
+
+## TIPS FOR BEST RESULTS
+
+### General Tips:
+- **Consistency**: Always include "classic Disney 1950s-1960s painted background style"
+- **No text in images**: Let the slides add text
+- **Aspect ratio**: Request 16:9 (1920x1080) or landscape orientation
+- **Color harmony**: Each story has a color theme (browns for spiders, greens for rabbits, etc.)
+
+### For Midjourney:
+Add these parameters: `--ar 16:9 --style raw --v 6`
+
+### For DALL-E:
+- Use "landscape" orientation
+- May need to simplify complex prompts
+- Can iterate on specific elements
+
+### For Leonardo.ai:
+- Use "Anime" or "Illustration" preset
+- Enable "Prompt Magic" for better adherence
+- Resolution: 1536x864 or higher
+
+### For Ideogram:
+- Use "Illustration" style
+- Magic Prompt ON
+- Aspect ratio 16:9
+
+---
+
+## BATCH GENERATION STRATEGY
+
+1. **Start with 5 critical images** (marked MUST HAVE above)
+2. **Test render** the presentation to see how they look
+3. **Generate remaining images** in batches of 5-10
+4. **Adjust style** if needed based on first batch
+
+---
+
+## ALTERNATIVE: USE SOLID COLORS
+
+If image generation is taking too long, you can modify the QMD to use solid colors:
+
+Replace `background-image="images/filename.png"` with:
+- Spiders: `background-color="#3d2616"`
+- Rabbits: `background-color="#2d4a32"`
+- Badgers: `background-color="#4a3420"`
+- Owls: `background-color="#2a2646"`
+- Songbirds: `background-color="#3a2a4a"`
+- Beavers: `background-color="#4a3a2a"`
+- Eagles: `background-color="#2a3a4a"`
+
+This works surprisingly well and maintains thematic color coding!

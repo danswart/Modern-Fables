@@ -1,0 +1,765 @@
+---
+title: "Tales of Truth and Illusion"
+subtitle: "Fables for Our Time"
+author: "Your Name"
+format:
+  revealjs:
+    theme: serif
+    transition: fade
+    slide-number: true
+    background-transition: fade
+    width: 1920
+    height: 1080
+---
+
+# Tales of Truth and Illusion {background-color="#2c1810"}
+
+::: {.notes}
+Opening title slide - ornate, storybook feeling
+:::
+
+![](images/title_background.png){.absolute top=0 left=0 width="100%" height="100%"}
+
+::: {style="position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; text-shadow: 2px 2px 4px black;"}
+## Tales of Truth and Illusion
+### Fables for Our Time
+:::
+
+::: {.fragment .fade-up style="position: absolute; bottom: 10%; left: 50%; transform: translateX(-50%); color: white; font-style: italic;"}
+*When appearances replace truth, heroes must restore clarity*
+:::
+
+<!-- 
+IMAGE PROMPT FOR title_background.png:
+"An enchanting storybook opening page with a large ornate book lying open, magical sparkles and light emanating from the pages, warm candlelight, medieval fantasy style, rich browns and golds, classic Disney animation aesthetic from 1950s-1960s, painted background art style similar to Sleeping Beauty"
+-->
+
+---
+
+# The Spider Weavers {background-color="#1a0f0a"}
+
+![](images/spider_guild.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.4"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+In the forest kingdom of Arachnia, spider weavers created silk so fine it shimmered like moonlight. 
+
+Their secret? Apprentices trained blindfolded for three years, learning to judge silk quality by touch alone.
+
+"The eyes can be fooled," taught Master Spinner. "But the legs never lie."
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR spider_guild.png:
+"A majestic spider guild hall in a mystical forest, elegant spiders working at ornate weaving looms, shimmering magical silk threads catching moonlight through Gothic windows, warm interior lighting, rich tapestries on walls, classic Disney Sleeping Beauty castle interior aesthetic, painted background style, no modern elements"
+-->
+
+---
+
+## The Reform {background-image="images/spider_reform.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+When young Prince Orb took the throne, he was horrified by blindfold training.
+
+"This is barbaric! Modern spiders should learn by watching videos and reading manuals!"
+
+The guild protested, but were overruled. This was progress.
+
+Production increased. Everyone celebrated.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR spider_reform.png:
+"A young royal spider prince in elegant robes gesturing dramatically at a university podium, modern educational diagrams and charts on walls behind him, other spiders taking notes, bright administrative office setting, classic storybook illustration style, 1960s Disney animation aesthetic similar to Robin Hood or Sword in the Stone, warm colors"
+-->
+
+---
+
+## The Hero Returns {background-image="images/spider_hero.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+Ten years later, young Silk graduated top of her class. But when a foreign merchant examined her tapestry, he walked away silently.
+
+Devastated, she sought out Old Spinner in his hollow tree.
+
+"Teach me the old way," she begged.
+
+For three years, Silk trained blindfolded. When she finally opened her eyes, she wept—she could see the difference.
+
+She returned and challenged the guild to a blind quality test. The demonstration was irrefutable.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR spider_hero.png:
+"A determined young spider with a blindfold being trained by a wise elderly master spider in a cozy tree hollow workshop, dim lantern light, teaching moment between generations, silk threads visible, emotional and touching scene, classic Disney mentor-student dynamic like Merlin and Arthur, hand-painted background style, warm earth tones"
+-->
+
+---
+
+## Truth Restored {background-image="images/spider_victory.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px;"}
+
+The kingdom reinstated traditional training. Prince Orb, humbled, admitted: "We confused comfort with progress."
+
+Today, Arachnia's silk is prized once more.
+
+**The Moral:** When ease replaces discipline, we produce graduates who know *about* the craft but cannot *practice* it. True heroes remind us that difficulty is not the enemy of learning—it is the pathway.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR spider_victory.png:
+"A spider guild celebration with beautiful shimmering tapestries displayed, young Silk being honored by the prince, guild members applauding, golden sunset light streaming through windows, triumphant but humble atmosphere, classic Disney happy ending scene aesthetic like Cinderella or Sleeping Beauty, rich jewel tones, painted background style"
+-->
+
+---
+
+# The Rabbit Warren of Sorrows {background-color="#1a3a2a"}
+
+![](images/rabbit_island.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.5"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+On a distant island lived rabbits descended from refugees who had fled the Great Fox Wars.
+
+The first generation had truly suffered. Their descendants, prosperous and safe, formed societies to honor ancestral trauma.
+
+Soon, having the most sorrowful lineage became a mark of status.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR rabbit_island.png:
+"A peaceful rabbit island community with cozy burrows built into rolling green hills, ocean in background, cherry blossom trees, quaint village feel, rabbits in old-fashioned clothing going about daily life, pastoral and serene, classic storybook illustration like Beatrix Potter meets Disney's Robin Hood, soft watercolor style, golden hour lighting"
+-->
+
+---
+
+## The True Refugee {background-image="images/rabbit_fleet.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+One day, a refugee named Fleet arrived, fleeing a real war. His family had died. He had walked for months.
+
+At the Office of Sorrowful Affairs, a clerk examined his papers: "I'm sorry, but only ancestral sorrows—four generations old—qualify for official recognition."
+
+Fleet was stunned. That night, he watched comfortable rabbits recite poems about hunger they'd never felt, exile they'd never experienced.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR rabbit_fleet.png:
+"A weathered, scarred rabbit in tattered clothes standing before a bureaucratic office desk, well-dressed clerk rabbit examining papers with bureaucratic indifference, contrast between the worn refugee and the comfortable official, emotional scene, Disney Robin Hood character design style, muted colors for mood, painted background"
+-->
+
+---
+
+## Hope Speaks Truth {background-image="images/rabbit_hope.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+A young rabbit named Hope approached Fleet afterward. His words shook her.
+
+She began questioning: Was honoring ancestors the same as pretending to be them?
+
+Hope wrote an editorial: "We honor our ancestors by not pretending their pain is ours. We honor them by building a world where such pain is rare."
+
+The essay went viral among young rabbits. The Office was reformed. The island began welcoming new refugees—helping them heal, not asking them to perform their trauma.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR rabbit_hope.png:
+"A brave young rabbit woman writing by candlelight at a wooden desk, determined expression, papers and quill, other young rabbits reading her work in background, inspiring moment of truth-telling, classic Disney heroine aesthetic like Belle from Beauty and the Beast, warm interior lighting, painted style"
+-->
+
+---
+
+## A New Beginning {background-image="images/rabbit_community.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+Fleet stayed on the island. Before he died, he told Hope: "You gave me something I didn't expect—a community that learned to distinguish between honoring the past and living in it."
+
+**The Moral:** When suffering becomes identity rather than experience, we betray both truth and those who truly suffer. Heroes remind us that honoring the past means learning from it, not living in it.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR rabbit_community.png:
+"Diverse rabbits of different ages working together in a welcoming community center, helping actual refugees, warm and caring atmosphere, sunset through windows, everyone working together with genuine compassion, classic Disney community celebration scene like end of Robin Hood, painted background, rich warm colors"
+-->
+
+---
+
+# The Badger Market {background-color="#3a2a1a"}
+
+![](images/badger_market.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.4"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+In the valley of Millstone, badger merchants prospered through honest trade.
+
+Brass scales stood in every market, calibrated by the Guild of Measures. A pound was a pound, and trade was fair.
+
+For three hundred years, this system ensured prosperity.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR badger_market.png:
+"A bustling medieval marketplace with badger merchants at wooden stalls, brass scales prominently displayed, colorful awnings, goods piled high, happy customers, three rivers meeting in background, prosperous and honest atmosphere, classic Disney market scene like Beauty and the Beast village, painted background style, warm daylight"
+-->
+
+---
+
+## Philosophy Arrives {background-image="images/badger_flint.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+Guild Master Flint, a philosophical badger, published a treatise: "On the Impossibility of Absolute Measure."
+
+He argued that since all weights were calibrated against other weights, there was no "true" weight—only consensus.
+
+The guild began teaching "dialogues about measurement" instead of testing scales.
+
+Within five years, trade collapsed. A pound might be sixteen ounces or fourteen, depending on the merchant.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR badger_flint.png:
+"A scholarly badger in academic robes gesturing at a chalkboard filled with philosophical diagrams and equations, other badgers looking confused, university lecture hall setting, slightly pretentious atmosphere, Disney's Sword in the Stone aesthetic with Merlin's study feel, painted style, muted academic colors"
+-->
+
+---
+
+## True Stands Firm {background-image="images/badger_true.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+Young True, a merchant's daughter, watched the chaos with growing anger. She found the old standard weights in the kingdom's vault—forgotten, dusty, still perfectly calibrated.
+
+She set up her stall with scales certified against the old standards. A sign read: "Honest Weight, Old Way."
+
+Customers flocked to her. Other merchants demanded the same standards. True brought the ancient weights to the King.
+
+"Your Majesty," she said, "philosophy can question whether weight exists. But merchants selling grain cannot afford such questions."
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR badger_true.png:
+"A determined young female badger at her market stall, confidently weighing goods on perfectly balanced brass scales, honest and straightforward expression, customers lined up trustingly, her sign 'Honest Weight Old Way' visible, classic Disney heroine determination like Belle or Jasmine, painted background, golden afternoon light"
+-->
+
+---
+
+## Honesty Returns {background-image="images/badger_restored.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+The King reconstituted the guild with the old standards. Within two years, trade returned.
+
+True became the youngest guild master in Millstone's history.
+
+**The Moral:** Abstract questions about truth are fascinating until you need to buy bread. Heroes remind us that some truths are not negotiable, and protecting them requires courage to seem unsophisticated.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR badger_restored.png:
+"A thriving marketplace restored to prosperity, True being honored by the king, merchants with honest scales, goods flowing, prosperity returned, celebration atmosphere, classic Disney triumphant ending like Sleeping Beauty celebration scene, painted background, rich jewel tones, golden hour lighting"
+-->
+
+---
+
+# The Owl Physicians {background-color="#1a1a3a"}
+
+![](images/owl_hospital.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.5"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+In the forest of Nightwing, owl physicians trained for years—learning anatomy through dissection, diagnosis through careful observation.
+
+Many apprentices failed the rigorous training.
+
+"This is inequitable!" declared Zara, a reformer. "We must make medicine more accessible!"
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR owl_hospital.png:
+"A grand owl hospital built into ancient oak trees, Gothic windows glowing with warm light, wise owl physicians in robes treating patients, medieval medical aesthetic meets forest magic, classical Disney Sleeping Beauty castle interior feel, painted background style, moonlight and lantern light, rich deep colors"
+-->
+
+---
+
+## The Reform and The Plague {background-image="images/owl_plague.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+She redesigned training: less dissection, more reading; fewer difficult exams, more reflective essays.
+
+Graduation rates tripled. Everyone celebrated.
+
+Then plague struck. Young physicians, trained the new way, couldn't diagnose the illness. They consulted their books while patients died.
+
+The old physicians, overworked and few, tried to save everyone.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR owl_plague.png:
+"A chaotic hospital ward, young owl physicians looking confused at their medical books, elderly master owl physicians exhausting themselves treating desperately ill patients, crisis atmosphere, emotional scene showing consequences, Disney's more serious moments like Sleeping Beauty's dark scenes, dramatic lighting, painted style"
+-->
+
+---
+
+## Keen's Courage {background-image="images/owl_keen.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+Young Keen, watching her patients die, flew to the mountains where Old Healer had retired.
+
+"Teach me the hard way," she begged.
+
+For three years, Keen studied as apprentices once had. When she returned, she could diagnose at a glance what her peers couldn't see after hours of reading.
+
+At a guild meeting, she demonstrated: presented with sick patients, she diagnosed correctly while other young physicians guessed wrong.
+
+The evidence was damning and irrefutable.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR owl_keen.png:
+"A young determined owl physician being trained by an ancient wise master owl in a mountain monastery, studying anatomical specimens by candlelight, serious learning atmosphere, mentor-student bond, classic Disney teacher-student dynamic like Sword in the Stone, painted background, warm earth tones and candlelight"
+-->
+
+---
+
+## Healing Restored {background-image="images/owl_restored.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+The guild reinstated rigorous training. Keen became the youngest guild master in history.
+
+Under her leadership, Nightwing's medicine regained its reputation.
+
+**The Moral:** In crafts where competence has life-or-death consequences, the measure of training is not how many complete it, but whether graduates can perform what the craft requires.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR owl_restored.png:
+"A reformed owl medical guild with Keen teaching the next generation properly, students learning both theory and hands-on practice, balance of compassion and competence, respected hospital atmosphere, classic Disney wisdom-passing scene, painted background, warm light, hopeful atmosphere"
+-->
+
+---
+
+# The Songbird Monastery {background-color="#2a1a3a"}
+
+![](images/songbird_monastery.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.5"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+High in the mountains, songbirds practiced a sacred art: singing to crystals in dark caves until the crystals sang back.
+
+The resonance revealed truths that couldn't be spoken. The art required absolute stillness of mind—a lifetime's work.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR songbird_monastery.png:
+"A mystical mountain monastery perched on snowy peaks, songbirds in monks' robes, crystal caves glowing with ethereal light, magical and spiritual atmosphere, majestic and remote, classic Disney fantasy aesthetic like Fantasia's more spiritual sequences, painted background, purple and blue tones with magical lighting"
+-->
+
+---
+
+## The False School {background-image="images/songbird_jay.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+Jay, a merchant's son, trained for three years but couldn't quiet his busy mind. No crystal ever answered him.
+
+He left and opened a school: "Crystal Singing—Results in Six Months!"
+
+Students struck tuning forks against glass and called it crystal singing. These graduates became consultants, confidently pronouncing on all matters.
+
+Their pronouncements were confident but hollow.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR songbird_jay.png:
+"A flashy commercial school in a lowland city, songbirds striking tuning forks against glass cups in brightly lit classrooms, certificates on walls, superficial and commercial atmosphere contrasting with true monastery, Disney's portrayal of charlatans like Honest John from Pinocchio, painted style, garish bright colors"
+-->
+
+---
+
+## Listen Achieves Truth {background-image="images/songbird_listen.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+Young Listen graduated from Jay's school but felt something was hollow. She flew to the monastery.
+
+"Teach me truly," she asked the abbot.
+
+For five years, Listen fasted, climbed into darkness, practiced stillness. Then one dawn, a crystal answered.
+
+The sound was unlike anything else—not vibration but truth itself, resonating through her hollow bones.
+
+She flew down to offer the lowland cities a choice: her small, slow, difficult teaching, or Jay's quick, comfortable certainty.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR songbird_listen.png:
+"A beautiful moment of spiritual breakthrough—a young songbird alone in a crystal cave, magical crystals glowing and resonating with ethereal light, profound moment of enlightenment, mystical and transcendent, classic Disney magical moments like Fantasia or Sleeping Beauty's blessing scene, painted background, luminous colors, magical atmosphere"
+-->
+
+---
+
+## The True Path {background-image="images/songbird_truth.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+Few students chose Listen's path. But some stayed. And slowly, one achieved the crystal song.
+
+Jay's school remained large and successful. The monastery remained small and poor.
+
+But in that monastery, sometimes a monk becomes still enough to hear a crystal sing—and knows a truth that no amount of confident pronouncement could approximate.
+
+**The Moral:** The form of understanding can be copied, but understanding itself must be earned. Heroes prove what is possible through demonstration of the unbridgeable difference between technique and truth.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR songbird_truth.png:
+"Split scene: one side showing Jay's crowded commercial school with certificates, other side showing Listen's small teaching room with a few dedicated students and actual glowing crystals, contrast between quantity and quality, truth vs appearance, painted background, symbolic composition"
+-->
+
+---
+
+# The Beaver Builders {background-color="#3a2a1a"}
+
+![](images/beaver_dam.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.4"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+By the Great River stood the city of Dam, founded by beaver engineers whose bridges lasted centuries.
+
+Their craft was taught through apprenticeship—ten years learning to feel how stress flows through wood and stone.
+
+The council, wanting faster training, established an engineering school. Students learned from textbooks.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR beaver_dam.png:
+"A magnificent beaver city built along a great river, impressive bridges spanning the water, beaver engineers in work vests examining blueprints, industrious and prosperous atmosphere, classic Disney busy village scene like Beauty and Beast village or Robin Hood, painted background, warm daylight, rich earth tones"
+-->
+
+---
+
+## Bridges Fall {background-image="images/beaver_collapse.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+Graduates built bridges in three years instead of a decade.
+
+The bridges began to fall.
+
+Young Hold, whose own bridge had collapsed killing seven otters, sought out an old master.
+
+"Teach me," Hold begged. "I built by the book. Seven died when my bridge fell."
+
+For ten years, Hold apprenticed—learning to read water, to choose wood by its grain, to feel where force wanted to flow.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR beaver_collapse.png:
+"A dramatic scene of a bridge collapse, beavers in shock, debris in rushing water, young Hold looking devastated at what his inadequate training caused, serious consequences shown, Disney's more dramatic moments like Bambi's fire or Sleeping Beauty's darker scenes, painted style, dramatic lighting and mood"
+-->
+
+---
+
+## The Demonstration {background-image="images/beaver_test.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+When Hold returned to Dam, he challenged the engineering school:
+
+"Build a test bridge. I will build one beside it. We will see which holds."
+
+The school-trained engineers built an impressive structure following all the latest designs. Hold built a simple bridge using the old methods.
+
+They loaded both with stone. The school's bridge groaned and swayed. Hold's bridge stood silent and sure.
+
+The demonstration convinced the council.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR beaver_test.png:
+"Two bridges side by side being tested with heavy stones, crowd of beavers watching, one bridge swaying dangerously while Hold's bridge stands firm and steady, moment of undeniable truth, dramatic demonstration scene, painted background, tension and resolution, classic Disney justice-served moment"
+-->
+
+---
+
+## Knowledge Restored {background-image="images/beaver_success.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+Hold reformed the school—marrying theory with apprenticeship. Theory and practice together.
+
+Within a generation, Dam's bridges were trusted once more.
+
+**The Moral:** Some knowledge lives in the hands and cannot be transferred to books alone. Heroes don't just speak truth—they prove it through works that cannot be denied.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR beaver_success.png:
+"Hold teaching new students both in classroom and on actual bridge construction, balance of book learning and hands-on practice, students engaged and learning properly, respected master with successful students, classic Disney happy ending with wisdom passed on, painted background, warm golden light"
+-->
+
+---
+
+# The Eagle Cartographers {background-color="#1a2a3a"}
+
+![](images/eagle_mountains.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.5"}
+
+::: {style="padding: 50px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px;"}
+
+In the high mountains, eagle cartographers produced maps so accurate that a captain could trust them with his life.
+
+Each map took years—eagles would fly the coastlines themselves, verifying every bay and reef.
+
+As the world expanded, young Silas proposed: "Let's compile reports from other birds."
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR eagle_mountains.png:
+"Majestic eagle cartographers in a high mountain aerie, detailed maps spread across large tables, eagles examining coastlines through windows, professional and dedicated atmosphere, Disney's more majestic adventure scenes like Rescuers Down Under, painted background, mountain peaks and sky, cool colors with warm interior light"
+-->
+
+---
+
+## Maps Verify Themselves {background-image="images/eagle_false_maps.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.9em;"}
+
+The guild agreed. Maps were produced in months—beautiful, comprehensive, and some were wrong.
+
+Ships foundered. When errors were reported, Silas said: "No map is perfect."
+
+But something insidious happened: new explorers navigated by the faulty maps. Their reports confirmed the maps because they'd seen the world through the maps' lens.
+
+The maps began verifying themselves.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR eagle_false_maps.png:
+"A chaotic guild office with eagles frantically compiling reports, maps covering walls with contradictory information, some eagles looking uncertain, papers flying everywhere, contrast with earlier careful work, Disney's scenes of bureaucratic chaos, painted style, cluttered and confusing atmosphere"
+-->
+
+---
+
+## Clear Insists on Truth {background-image="images/eagle_clear.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 80px; font-size: 0.85em;"}
+
+Young Clear, nearly killed by a faulty map, sought out True-sight—an old eagle making small maps the old way.
+
+For twenty years, Clear trained, flying coastlines herself.
+
+Then disaster struck: the Royal Fleet, using guild maps, sailed into rocks that shouldn't have existed. Fifty ships lost.
+
+Clear presented her maps to the King: "I can show you the difference between maps made from observation and maps made from other maps."
+
+She demonstrated. The King sent birds to verify. Clear was right.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR eagle_clear.png:
+"A determined young eagle flying along dangerous coastlines in harsh weather, carefully mapping with tools, dedication to getting it right despite difficulty, solo journey of verification, classic Disney hero's journey aesthetic, painted background, dramatic skies and seas, perseverance shown through weather and determination"
+-->
+
+---
+
+## Honest Cartography {background-image="images/eagle_restored.png" background-size="cover"}
+
+::: {style="padding: 40px; background: rgba(255,255,255,0.85); border-radius: 15px; margin: 100px;"}
+
+Clear became the new guild master. She established a rule: "Mark what we've verified and what we've only compiled. Let the user decide how much to trust."
+
+The guild rebuilt its reputation on honest uncertainty.
+
+**The Moral:** When verification becomes circular, institutions can be perfectly confident while entirely wrong. Heroes insist on grounding claims in observation, not consensus.
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR eagle_restored.png:
+"A reformed cartographer's guild, Clear showing the king and council a map with clear markings of verified vs unverified areas, transparency and honesty restored, maps being used successfully by ship captains, classic Disney wisdom-and-justice-prevail ending, painted background, clear bright light suggesting clarity and truth"
+-->
+
+---
+
+# The Pattern {background-color="#1a1a1a"}
+
+::: {style="padding: 80px; color: white;"}
+
+## In Every Fable, The Same Pattern:
+
+::: {.incremental}
+1. **A craft serves truth** (weaving, measuring, healing, knowing)
+2. **Difficulty is removed** (for compassion, accessibility, efficiency)
+3. **Appearance replaces substance** (metrics rise, quality falls)
+4. **Reality asserts itself** (bridges fall, patients die, ships sink)
+5. **A hero relearns truth** (the hard way, through discipline)
+6. **Truth is demonstrated** (undeniably, through results)
+7. **The institution reforms** (or truth survives in exile)
+:::
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR pattern_background:
+"An abstract symbolic image showing a cycle or pattern, ancient book with seven illustrated panels showing the stages, mystical and timeless feeling, storybook illustration style, rich colors, suggesting universal truth and recurring patterns throughout history"
+-->
+
+---
+
+# The Lesson {background-color="#2c1810"}
+
+![](images/closing_wisdom.png){.absolute top=0 left=0 width="100%" height="100%" opacity="0.6"}
+
+::: {style="padding: 80px; background: rgba(255,255,255,0.9); border-radius: 20px; margin: 100px; color: black;"}
+
+## When institutions choose comfort over truth:
+
+- **Credentials replace competence**
+- **Process replaces purpose**  
+- **Consensus replaces reality**
+- **Good intentions excuse bad results**
+
+## But heroes can restore clarity:
+
+Not through argument, but through **demonstration**  
+Not through rhetoric, but through **results**  
+Not by condemning others, but by **proving what is possible**
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR closing_wisdom.png:
+"A grand storybook closing page with all seven animal heroes gathered together in a circle of light, each holding a symbol of their craft (silk, scales, medicine, crystal, bridge, map), unity in pursuing truth, classic Disney all-heroes-united finale, painted background, warm glowing light, inspirational and hopeful"
+-->
+
+---
+
+# The Choice {background-color="#1a0f0a"}
+
+::: {style="text-align: center; padding: 100px; color: white;"}
+
+## Every generation faces the same choice:
+
+::: {.fragment .fade-up style="font-size: 1.5em; margin: 50px;"}
+**Will we have the courage**  
+**to choose difficult truth**  
+**over comfortable illusion?**
+:::
+
+::: {.fragment .fade-up style="font-size: 1.2em; margin: 50px; font-style: italic;"}
+The emperor's clothes do not become real  
+because everyone agrees to see them.
+
+Winter, when it comes, will not be fooled.
+:::
+
+:::
+
+<!-- 
+IMAGE PROMPT:
+"A lone figure (perhaps a child from Emperor's New Clothes) pointing at truth while crowds look away, symbolic image, classic Disney courage-to-speak-truth aesthetic, painted background, dramatic lighting with hope breaking through darkness"
+-->
+
+---
+
+# {background-color="#000000"}
+
+::: {style="text-align: center; padding: 200px; color: white;"}
+
+## The End
+
+*May we have the courage of Silk, Hope, True, Keen, Listen, Hold, and Clear*
+
+*May we choose truth over comfort*
+
+*May we build institutions worthy of trust*
+
+:::
+
+<!-- 
+IMAGE PROMPT FOR final_slide:
+"A beautiful storybook closing with ornate borders, the seven heroes' silhouettes in a circle around a glowing light representing truth, stars in night sky, sense of completion and hope, classic Disney storybook ending aesthetic, painted style, deep blues and golds, magical and timeless feeling"
+-->
+
+---
+
+# Image Generation Instructions
+
+To complete this presentation, generate images for each slide using AI image generators (DALL-E, Midjourney, Stable Diffusion, etc.)
+
+## Tips for Best Results:
+
+1. **Use the prompts provided** in the HTML comments above each slide
+2. **Maintain consistent style**: Request "classic Disney 1950s-1960s painted background style" in each prompt
+3. **Color consistency**: Each story has its own color theme
+4. **Save images** with the exact filenames shown (e.g., `title_background.png`)
+5. **Create an `images/` folder** in the same directory as this .qmd file
+6. **Resolution**: Generate at 1920x1080 for best RevealJS display
+
+## Alternative Approach:
+
+If you prefer not to generate all images, you can:
+- Use the presentation with placeholder images
+- Add images only for key slides
+- Replace image backgrounds with solid colors
+
+## Rendering:
+
+Once images are in place, render with:
+```bash
+quarto render fables_presentation.qmd
+```
+
+This will create an HTML presentation ready to share!
+
+## Quick Start Without Images:
+
+Want to see it NOW? Replace image backgrounds with solid colors:
+- Find each `background-image="images/filename.png"`
+- Replace with story-specific colors:
+  - Spiders: `background-color="#3d2616"` (warm brown)
+  - Rabbits: `background-color="#2d4a32"` (forest green)  
+  - Badgers: `background-color="#4a3420"` (earth brown)
+  - Owls: `background-color="#2a2646"` (deep purple)
+  - Songbirds: `background-color="#3a2a4a"` (mystic purple)
+  - Beavers: `background-color="#4a3a2a"` (wood brown)
+  - Eagles: `background-color="#2a3a4a"` (sky blue)
+
+This works beautifully and maintains thematic color coding!

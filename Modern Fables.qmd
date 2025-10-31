@@ -1,0 +1,206 @@
+---
+title: "Three Parables on Perception and Truth"
+author: "Dan Swart"
+format:
+  html:
+    toc: true
+    theme: cosmo
+  pdf:
+    documentclass: scrartcl
+    mainfont: "Georgia"
+  docx: default
+execute: 
+  echo: false
+---
+
+### Prompts
+
+1. how would you describe the social phenomena we see now that is 'woke', 'victimhood', and the 'grievance culture'? I'm trying to write a brief narrative of the destructive effects of hearing claims such as these and acting on them as if they were true. What are the pros and cons of acting on claims such as these 'as if' they were true? The socialists have recognized the problem in trying to convince a western, prosperous culture that such victimization is rampant, even institutionalized. Accordingly, they have created labels such as 'evidence-based', 'science-based', and other such glosses they put on calls for expensive, culture-destroying policies to 'rid' the west of such 'colonization' effects. These calls for 'change' often include 'evidence' based on extremely weak, unscientific studies that appear to point in that direction (if they are accompanied by data or studies at all). The weakened minds of western politicians and education 'leaders' have no impulse to test these claims, scientifically or other wise. They are not equipped to do it, and have no desire to do it. I think there are great (and potentially terrible) costs of building our culture and our students by living life this way. What does it matter if we act on things that are untrue as 'true', when more rational means are available to test the truth value of such claims? 'm even trying to dream up new fables, parables, allegories, or morality tales to illustrate the dangers of such cultural practices. Do you create modern fables, parables, allegories, or morality tales?
+
+Here’s a clear description of each category you mentioned — moral and reflective, satirical, and literary and poetic — along with examples from well-known stories.
+
+🧭 1. Moral and Reflective
+
+Goal: To teach or illuminate a truth through calm reflection and moral reasoning.
+Tone: Serious, balanced, wise — not angry, but quietly persuasive.
+Structure: A situation reveals a moral dilemma; the reader is guided to reflect on the right path.
+Effect: The reader feels enlightened or sobered, not mocked.
+
+Techniques:
+
+Simple, clear narrative.
+
+Symbolic characters (The Scholar, The Farmer, The Student).
+
+Ending often delivers a quiet moral insight, sometimes in a single sentence.
+
+Famous examples:
+
+“The Emperor’s New Clothes” (Hans Christian Andersen) — a society fools itself into believing what is not true, out of fear of appearing foolish.
+
+“The Tortoise and the Hare” (Aesop) — slow, steady truth triumphs over arrogance.
+
+“The Ones Who Walk Away from Omelas” (Ursula K. Le Guin) — a reflective moral parable about complicity and moral trade-offs.
+
+Use this tone if:
+You want readers to think deeply about how truth and integrity are eroded when people act on comforting falsehoods.
+
+🪞 2. Satirical
+
+Goal: To expose folly, hypocrisy, or corruption through humor, irony, or exaggeration.
+Tone: Witty, biting, or darkly comic.
+Structure: Uses absurdity to make the falsehoods of a culture unmistakable.
+Effect: The reader laughs — then feels uneasy, realizing the laughter is at their own society.
+
+Techniques:
+
+Irony and exaggeration.
+
+Characters embody social absurdities rather than individuals.
+
+Tone can shift from comic to tragic.
+
+Famous examples:
+
+“Animal Farm” (George Orwell) — political idealism becomes tyranny.
+
+“Gulliver’s Travels” (Jonathan Swift) — human pretensions are mocked through absurd worlds.
+
+“Candide” (Voltaire) — blind optimism exposed through relentless misfortune.
+
+Use this tone if:
+You want to show the madness of self-deception — how institutions and elites justify the absurd under banners like “science-based” or “evidence-informed,” even when the evidence is hollow.
+
+🌿 3. Literary and Poetic
+
+Goal: To evoke meaning emotionally rather than teach it didactically.
+Tone: Symbolic, lyrical, and layered with metaphor.
+Structure: Story unfolds like a dream or myth; multiple interpretations possible.
+Effect: The reader feels the truth rather than being told it.
+
+Techniques:
+
+Strong imagery and rhythm.
+
+Archetypal themes — light vs. shadow, blindness vs. sight, masks, mirrors, gardens, rivers.
+
+Open-ended meaning.
+
+Famous examples:
+
+“The Prophet” (Kahlil Gibran) — spiritual allegory about wisdom and human frailty.
+
+“The Little Prince” (Antoine de Saint-Exupéry) — poetic moral exploration disguised as a children’s story.
+
+“The Allegory of the Cave” (Plato) — philosophical imagery expressing enlightenment and ignorance.
+
+Use this tone if:
+You want to express the loss of truth as a kind of spiritual or civilizational amnesia, where people forget how to see clearly.
+
+⚖️ Summary Table
+Tone	Aim	Emotion	Famous Example	Best For
+Moral & Reflective	Illuminate truth, encourage reflection	Calm clarity	The Emperor’s New Clothes	Ethical or philosophical critique
+Satirical	Expose folly or hypocrisy	Irony, laughter, discomfort	Animal Farm	Cultural or political critique
+Literary & Poetic	Evoke symbolic or emotional truth	Awe, melancholy	The Little Prince	Civilizational or existential critique
+
+
+
+| Tone                   | Aim                                    | Emotion                     | Famous Example              | Best For                               |
+| ---------------------- | -------------------------------------- | --------------------------- | --------------------------- | -------------------------------------- |
+| **Moral & Reflective** | Illuminate truth, encourage reflection | Calm clarity                | *The Emperor’s New Clothes* | Ethical or philosophical critique      |
+| **Satirical**          | Expose folly or hypocrisy              | Irony, laughter, discomfort | *Animal Farm*               | Cultural or political critique         |
+| **Literary & Poetic**  | Evoke symbolic or emotional truth      | Awe, melancholy             | *The Little Prince*         | Civilizational or existential critique |
+
+
+
+
+
+# Preface
+
+These are three short allegories about the quiet perils of appearance, judgment, and belief.  
+They do not speak of statistics or justice, but of bells, lanterns, and gardens—three mirrors  
+through which we might glimpse the habits of our own time.
+
+---
+
+# The Bells of Fairhaven
+
+In the town of Fairhaven, four bells hung in the tower—one for each quarter of the city.  
+Each morning, they rang together so the merchants would open their shops, the teachers their schools,  
+and the farmers their gates.
+
+One spring morning, a traveler passing through paused to listen.  
+He tilted his head and frowned. “The eastern bell,” he said, “sounds duller than the rest.”  
+He told the townsfolk that the tower must be playing favorites, that such a difference could not exist by chance.  
+
+The people murmured in agreement. “Yes, it does seem softer,” they said.  
+Meetings were held, banners raised, and soon the tower-keeper was summoned to explain himself.  
+He offered to climb the tower, to inspect the ropes and beams. But they refused.  
+“Inspection is meddling,” said the visitor. “It is plain for all to hear.”
+
+So the bells were taken down and melted.  
+Four new bells were cast, each exactly the same. When they rang again,  
+their sound was even, but somehow lifeless—like a song without breath.  
+
+Years later, a child playing near the old foundry found a fragment of one of the broken bells.  
+He struck it with a stick, and a single clear tone rose into the air—  
+a sound truer than all the new bells combined.
+
+*Perhaps harmony is not the sameness of voices, but the music that difference makes.*
+
+---
+
+# The Council of Shadows
+
+The city of Lumeron was built entirely of glass and light.  
+Every street glowed with lanterns, every courtyard shimmered with reflection.  
+At dusk, the people would admire their silhouettes on the walls—each one unique in height, curve, and edge.
+
+One season, the Council of Shadows convened to address a troubling discovery:  
+some shadows stretched longer than others. “This cannot stand,” said the Chair.  
+“If one shadow looms larger, it may think itself better.”  
+
+They ordered the lanterns lowered until the shadows appeared the same length.  
+Merchants grumbled that they could no longer read their scales.  
+Doctors protested they could not see to heal.  
+The Council replied, “Then close your eyes. Fairness needs no sight.”
+
+As the lamps dimmed to embers, the city fell quiet.  
+When no one could see another’s outline, the council declared their triumph:  
+“Now there are no differences among us.”
+
+And indeed, there were none—nor any light, nor life.
+
+---
+
+# The Garden of Uneven Blossoms
+
+Beyond a walled estate lay a garden famed for its colors.  
+Some flowers reached high to meet the sun; others curved beneath broad leaves,  
+their petals pale but fragrant. Birds came for nectar, bees for pollen, and poets for peace.
+
+Then one morning a new keeper arrived with scales, lines, and ledgers.  
+She walked the rows, measuring stalks and counting petals.  
+Her notes grew troubled. “These blossoms rise too tall,” she said.  
+“Those hide in shadow. The sun gives too much to some and too little to others.”
+
+So she spread ash upon the fertile soil, trimmed the trees that gave shade,  
+and built small fences so each plant might grow in its own square of light.  
+For a time, the garden seemed orderly. Yet the color faded from the blooms,  
+and the air grew still. The birds and bees moved on.
+
+When seasons turned and the keeper had long departed,  
+the wind carried wild seeds over the wall. They took root as they would—some high, some low,  
+each finding its place in the unmeasured light.  
+And once again, the garden lived.
+
+---
+
+# Afterword
+
+Each of these stories speaks, in its own disguise,  
+of a single peril: mistaking appearance for understanding.  
+When we quiet the differences that ask to be examined,  
+we trade the living world for a painted one—and call the stillness peace.
+
+

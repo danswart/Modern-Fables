@@ -1,0 +1,46 @@
+---
+title: "Presentation Users Manuel"
+format: html
+---
+
+What's Included:
+📊 Complete Presentation Structure
+
+25+ slides covering all 7 fables
+Each story flows across 3-4 slides
+Opening title, pattern recognition, and inspiring closing
+
+🎨 Detailed AI Image Prompts
+Every slide has a specific prompt in HTML comments requesting:
+
+Classic Disney aesthetic (1950s-1960s painted style like Sleeping Beauty, Robin Hood, Sword in the Stone)
+Specific scenes (the guild hall, the hero's training, the demonstration)
+Consistent color themes for each story
+Emotional moments captured visually
+
+🎬 Storybook Flow
+
+Each fable builds like a classic Disney tale
+Visual progression from golden age → decline → hero → restoration
+Inspirational closing about courage and truth
+
+How to Use It:
+Step 1: Generate Images
+Use the prompts with AI generators like:
+
+DALL-E (OpenAI)
+Midjourney
+Stable Diffusion
+Leonardo.ai
+Ideogram
+
+Each prompt is designed to request "classic Disney" style (pre-woke era as you requested!)
+Step 2: Save Images
+Create an images/ folder and save with exact names:
+
+title_background.png
+spider_guild.png
+spider_reform.png
+etc.
+
+Step 3: Render
